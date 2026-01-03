@@ -1,0 +1,22 @@
+{
+  "mappings": {
+    "io/github/adytech99/healthindicators/mixin/EntityRendererMixin": {
+      "render(Lnet/minecraft/client/render/entity/state/LivingEntityRenderState;Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/VertexConsumerProvider;I)V": "Lnet/minecraft/class_922;method_4054(Lnet/minecraft/class_10042;Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;I)V",
+      "updateRenderState(Lnet/minecraft/entity/LivingEntity;Lnet/minecraft/client/render/entity/state/LivingEntityRenderState;F)V": "Lnet/minecraft/class_922;method_62355(Lnet/minecraft/class_1309;Lnet/minecraft/class_10042;F)V"
+    },
+    "io/github/adytech99/healthindicators/mixin/EntityDamageMixin": {
+      "onDamaged(Lnet/minecraft/entity/damage/DamageSource;)V": "Lnet/minecraft/class_1309;method_48922(Lnet/minecraft/class_1282;)V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "io/github/adytech99/healthindicators/mixin/EntityRendererMixin": {
+        "render(Lnet/minecraft/client/render/entity/state/LivingEntityRenderState;Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/VertexConsumerProvider;I)V": "Lnet/minecraft/class_922;method_4054(Lnet/minecraft/class_10042;Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;I)V",
+        "updateRenderState(Lnet/minecraft/entity/LivingEntity;Lnet/minecraft/client/render/entity/state/LivingEntityRenderState;F)V": "Lnet/minecraft/class_922;method_62355(Lnet/minecraft/class_1309;Lnet/minecraft/class_10042;F)V"
+      },
+      "io/github/adytech99/healthindicators/mixin/EntityDamageMixin": {
+        "onDamaged(Lnet/minecraft/entity/damage/DamageSource;)V": "Lnet/minecraft/class_1309;method_48922(Lnet/minecraft/class_1282;)V"
+      }
+    }
+  }
+}
